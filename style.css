@@ -1,0 +1,83 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.form-div{
+    height: 30%;
+    width: 100%;
+    background-color: rgb(117, 116, 119);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form-div form{
+    height: 90%;
+    width: 30%;
+    background-color: rgb(24, 23, 23);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 10px 20px;
+    border-radius: 20px;
+    align-items: center;
+    color: white;
+
+}
+.form-div form button{
+    height:20%;
+    width: 50%;
+    border-radius: 10px;
+    
+}
+.form-div form input{
+    height:20%;
+    width: 80%;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+.form-div form select{
+    height:20%;
+    width: 50%;
+    border-radius: 10px;
+}
+.rest-div{
+    height: 70%;
+    background-color: pink;
+    display: flex;
+    padding:10px;
+    gap: 5px;
+}
+.card{
+    height:30%;
+    width: 20%;
+    color:white;
+    background-color: rgb(255, 0, 85);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.card .card-btns{
+    display: flex;
+    height: 20%;
+    width: 100%;
+    justify-content: space-around;
+
+}
+.card .card-btns button{
+    height:100%;
+    width:30%;
+    border-radius:10px;
+    background-color: WHITE;
+    color: black;
+    border:none
+}
+
